@@ -83,16 +83,27 @@ mkdir labs    # Make a new dir for the repo
 cd labs       # Move to the new dir
 ```
 
-Now follow [these instructions](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository#cloning-a-repository) to clone your team's lab-1b repository. **Make sure to select "ssh" option instead of "https" when copying the link.**
+Now clone your team's by running the following command on your local machine:
+```
+git clone git@github.com:cs205-sp-26/lab-1b-YOUR-USER-NAME.git
 
-The instructions linked above conclude with you running the following command on your local machine:
 ```
-git clone git@github.com:YOUR_USER_NAME_HERE/lab1-1b.git
+
+
+## IMPORTANT NOTE: If you are working with a partner, you need to make sure that you both clone the same repo!!! Decide what repo will be the shared one and share the username with your partner. To guarantee that your partner can clone the repo, the owner of the repository needs to go to Settings -> Collaborators and Teams and add the username of the partner. Make sure that you give them Admin privileges to your repo.
+
 ```
+
+For example, if Mr. X and I are in the same team, we both will type the command below. I will also make sure to go to my Github.com profile and add Mr. X in my lab-1b-jorgeSilveyra repo as an admin. 
+
+git clone git@github.com:cs205-sp-26/lab-1b-jorgeSilveyra.git
+```
+
 
 To confirm that everything was cloned correctly:
+
 ```
-cd lab-1b
+cd lab-1b-YOURUSERNAME
 ls          
 >README.md  test.sh #You should now see these three files
 ```
@@ -101,6 +112,14 @@ You can also test running the shell script:
 ```
 ./test.sh
 ```
+
+If you get an error running the file, make sure that you change the permissions first. A command like the one below can fix it: 
+
+```
+chmod +x test.sh
+```
+
+
 
 The next step is to make your Git repository aware of who you are, to be able to identify you in the changes you will be making. Both lab partners should execute the following commands with their respective information.
 
